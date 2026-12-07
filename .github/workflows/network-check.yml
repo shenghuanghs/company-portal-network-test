@@ -1,0 +1,22 @@
+name: Check public page from GitHub runner
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch public page
+        shell: bash
+        run: |
+          status="$(curl -L --retry 5 --retry-delay 2 -sS \
+            -o page.html \
+            -w '%{http_code}' \
+            https://shenghuanghs.github.io/company-portal-network-test/)"
+          echo "HTTP status: $status"
+          test "$status" = "200"
+          grep -F '<title>企业门户 | 访问测试</title>' page.html
