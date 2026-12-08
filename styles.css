@@ -168,6 +168,7 @@ a:focus-visible {
   border-radius: 11px;
   background: var(--green);
   color: #1e2922;
+  text-decoration: none;
 }
 
 .green-card p {
@@ -237,6 +238,14 @@ a:focus-visible {
 
 .health-card-confirm {
   background: var(--teal);
+  transition:
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.health-card-confirm:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(29, 84, 77, 0.13);
 }
 
 .health-card-confirm .card-icon {
