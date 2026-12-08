@@ -394,6 +394,18 @@ a:focus-visible {
   box-shadow: 0 8px 18px rgba(63, 111, 45, 0.14);
 }
 
+.action-card-quality-discovery {
+  background: #f2c2cf;
+}
+
+.action-card-quality-discovery .card-icon {
+  color: #a93f5b;
+}
+
+.action-card-quality-discovery:hover {
+  box-shadow: 0 8px 18px rgba(169, 63, 91, 0.14);
+}
+
 .module-empty {
   margin: 0;
   padding: 10px 4px;
