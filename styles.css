@@ -346,6 +346,30 @@ a:focus-visible {
   box-shadow: 0 8px 18px rgba(73, 67, 164, 0.14);
 }
 
+.action-card-quality-entry {
+  background: #aecfff;
+}
+
+.action-card-quality-entry .card-icon {
+  color: #174f91;
+}
+
+.action-card-quality-entry:hover {
+  box-shadow: 0 8px 18px rgba(23, 79, 145, 0.14);
+}
+
+.action-card-quality-defect {
+  background: #ffd0a8;
+}
+
+.action-card-quality-defect .card-icon {
+  color: #c74432;
+}
+
+.action-card-quality-defect:hover {
+  box-shadow: 0 8px 18px rgba(167, 65, 44, 0.14);
+}
+
 .module-empty {
   margin: 0;
   padding: 10px 4px;
