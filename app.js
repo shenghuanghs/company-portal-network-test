@@ -1,42 +1,16 @@
-const menuButton = document.querySelector(".menu-button");
-const siteNav = document.querySelector(".site-nav");
-const filters = [...document.querySelectorAll(".filter")];
-const noticeRows = [...document.querySelectorAll(".notice-row")];
-const todayLabel = document.querySelector("#today-label");
+const accordions = [...document.querySelectorAll(".accordion")];
 
-const formatter = new Intl.DateTimeFormat("zh-CN", {
-  month: "long",
-  day: "numeric",
-  weekday: "long",
-});
+for (const accordion of accordions) {
+  const trigger = accordion.querySelector(".accordion-trigger");
+  const panel = accordion.querySelector(".accordion-panel");
 
-todayLabel.textContent = formatter.format(new Date()).replace("星期", " · 星期");
+  if (!trigger || !panel) continue;
 
-menuButton?.addEventListener("click", () => {
-  const isOpen = siteNav.classList.toggle("is-open");
-  menuButton.setAttribute("aria-expanded", String(isOpen));
-});
+  trigger.addEventListener("click", () => {
+    const willOpen = trigger.getAttribute("aria-expanded") !== "true";
 
-siteNav?.addEventListener("click", (event) => {
-  if (event.target instanceof HTMLAnchorElement) {
-    siteNav.classList.remove("is-open");
-    menuButton.setAttribute("aria-expanded", "false");
-  }
-});
-
-for (const filter of filters) {
-  filter.addEventListener("click", () => {
-    const category = filter.dataset.filter;
-
-    for (const item of filters) {
-      item.classList.toggle("is-active", item === filter);
-    }
-
-    for (const row of noticeRows) {
-      row.classList.toggle(
-        "is-hidden",
-        category !== "all" && row.dataset.category !== category,
-      );
-    }
+    trigger.setAttribute("aria-expanded", String(willOpen));
+    panel.hidden = !willOpen;
+    accordion.classList.toggle("is-open", willOpen);
   });
 }
