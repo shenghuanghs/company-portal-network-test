@@ -1,7 +1,8 @@
-# Company Portal Network Test
+# FU1 业务数据管理平台移动端门户
 
-Static GitHub Pages site used to verify that a public HTTPS page is reachable
-from the company intranet and from external networks.
+纯静态移动端门户，用于集中展示业务模块入口。
 
-The page is a visual demonstration only. It does not connect to company systems
-or contain production announcements.
+- 固定首页入口与可折叠模块目录
+- 移动端四列入口网格
+- “健康管理表 全员填写”跳转到钉钉低代码表单
+- 无后端、无数据库、无敏感数据
