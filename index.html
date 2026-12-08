@@ -72,17 +72,17 @@
           </div>
         </section>
 
-        <section class="accordion is-open" data-module="health">
+        <section class="accordion" data-module="health">
           <button
             class="accordion-trigger"
             type="button"
-            aria-expanded="true"
+            aria-expanded="false"
             aria-controls="health-panel"
           >
             <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
             <span>健康管理表</span>
           </button>
-          <div class="accordion-panel" id="health-panel">
+          <div class="accordion-panel" id="health-panel" hidden>
             <div class="health-grid">
               <a
                 class="health-card health-card-fill"
@@ -124,17 +124,17 @@
           </div>
         </section>
 
-        <section class="accordion is-open" data-module="safety">
+        <section class="accordion" data-module="safety">
           <button
             class="accordion-trigger"
             type="button"
-            aria-expanded="true"
+            aria-expanded="false"
             aria-controls="safety-panel"
           >
             <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
             <span>安全模块</span>
           </button>
-          <div class="accordion-panel" id="safety-panel">
+          <div class="accordion-panel" id="safety-panel" hidden>
             <div class="action-grid">
               <a
                 class="action-card action-card-observation"
@@ -150,17 +150,47 @@
           </div>
         </section>
 
-        <section class="accordion is-open" data-module="production">
+        <section class="accordion" data-module="quality">
           <button
             class="accordion-trigger"
             type="button"
-            aria-expanded="true"
+            aria-expanded="false"
+            aria-controls="quality-panel"
+          >
+            <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
+            <span>品质模块</span>
+          </button>
+          <div class="accordion-panel" id="quality-panel" hidden>
+            <p class="module-empty">模块内容待配置</p>
+          </div>
+        </section>
+
+        <section class="accordion" data-module="cost">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="cost-panel"
+          >
+            <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
+            <span>成本模块</span>
+          </button>
+          <div class="accordion-panel" id="cost-panel" hidden>
+            <p class="module-empty">模块内容待配置</p>
+          </div>
+        </section>
+
+        <section class="accordion" data-module="production">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="false"
             aria-controls="production-panel"
           >
             <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
             <span>生产模块</span>
           </button>
-          <div class="accordion-panel" id="production-panel">
+          <div class="accordion-panel" id="production-panel" hidden>
             <div class="action-grid">
               <a
                 class="action-card action-card-exception"
@@ -191,20 +221,6 @@
           </div>
         </section>
 
-        <section class="accordion" data-module="quality">
-          <button
-            class="accordion-trigger"
-            type="button"
-            aria-expanded="false"
-            aria-controls="quality-panel"
-          >
-            <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
-            <span>品质模块</span>
-          </button>
-          <div class="accordion-panel" id="quality-panel" hidden>
-            <p class="module-empty">模块内容待配置</p>
-          </div>
-        </section>
       </div>
     </main>
 
