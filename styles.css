@@ -430,6 +430,18 @@ a:focus-visible {
   box-shadow: 0 8px 18px rgba(118, 86, 49, 0.14);
 }
 
+.action-card-quality-outbound {
+  background: #e8c7bc;
+}
+
+.action-card-quality-outbound .card-icon {
+  color: #88503f;
+}
+
+.action-card-quality-outbound:hover {
+  box-shadow: 0 8px 18px rgba(136, 80, 63, 0.14);
+}
+
 .module-empty {
   margin: 0;
   padding: 10px 4px;
