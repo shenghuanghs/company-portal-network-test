@@ -146,18 +146,48 @@
                 <i class="fa-solid fa-clipboard-list card-icon" aria-hidden="true"></i>
                 <span>标准作业<br />观察</span>
               </a>
+            </div>
+          </div>
+        </section>
 
+        <section class="accordion is-open" data-module="production">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="true"
+            aria-controls="production-panel"
+          >
+            <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
+            <span>生产模块</span>
+          </button>
+          <div class="accordion-panel" id="production-panel">
+            <div class="action-grid">
               <a
                 class="action-card action-card-exception"
                 href="https://ldb.gtmc.com.cn:8443/mobile#/form/detail?startWorkflowCode=FLW202404165345&amp;return=%2Fapps%2Fapps-form-list%2FMDL202401116609%3Freturn%3D%252Fapp-item%252FAPP202310118452%253FcorpId%253Dding6146dd1f0ee764b4a1320dcb25e91351"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="打开模块异常联络表单"
+                aria-label="打开弧焊异常联络表单"
               >
                 <i class="fa-solid fa-triangle-exclamation card-icon" aria-hidden="true"></i>
-                <span>模块异常<br />联络</span>
+                <span>弧焊异常<br />联络</span>
               </a>
             </div>
+          </div>
+        </section>
+
+        <section class="accordion" data-module="energy">
+          <button
+            class="accordion-trigger"
+            type="button"
+            aria-expanded="false"
+            aria-controls="energy-panel"
+          >
+            <i class="fa-solid fa-chevron-right accordion-chevron" aria-hidden="true"></i>
+            <span>能源模块</span>
+          </button>
+          <div class="accordion-panel" id="energy-panel" hidden>
+            <p class="module-empty">模块内容待配置</p>
           </div>
         </section>
 
