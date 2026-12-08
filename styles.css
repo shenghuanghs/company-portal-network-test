@@ -310,6 +310,30 @@ a:focus-visible {
   box-shadow: 0 8px 18px rgba(139, 79, 53, 0.14);
 }
 
+.action-card-morning-pc {
+  background: #aac8ff;
+}
+
+.action-card-morning-pc .card-icon {
+  color: #102b4e;
+}
+
+.action-card-morning-pc:hover {
+  box-shadow: 0 8px 18px rgba(60, 102, 173, 0.14);
+}
+
+.action-card-morning-mobile {
+  background: #b9e1d9;
+}
+
+.action-card-morning-mobile .card-icon {
+  color: #133b3d;
+}
+
+.action-card-morning-mobile:hover {
+  box-shadow: 0 8px 18px rgba(36, 119, 111, 0.14);
+}
+
 .module-empty {
   margin: 0;
   padding: 10px 4px;
