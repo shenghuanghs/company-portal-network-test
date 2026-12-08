@@ -59,8 +59,8 @@ a:focus-visible {
   border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 12px;
   background-color: var(--header);
-  background-image: url("./assets/header-motif.png");
-  background-position: right top;
+  background-image: url("./assets/header-motif-clean.png");
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   color: #f4f8f4;
