@@ -19,4 +19,4 @@ jobs:
             https://shenghuanghs.github.io/company-portal-network-test/)"
           echo "HTTP status: $status"
           test "$status" = "200"
-          grep -F '<title>部品物流1科业务数据管理平台</title>' page.html
+          grep -F '<title>部品物流1科门户</title>' page.html
